@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>108 Professional AI Visual Identity Prompts | Imagination Dreams™</title>
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --surface: #ffffff;
+      --ink: #171526;
+      --muted: #56526b;
+      --indigo: #2c1654;
+      --indigo-2: #4a2278;
+      --gold: #d4a437;
+      --gold-soft: #f6ebd0;
+      --border: #e6e0d5;
+      --radius: 18px;
+      --shadow: 0 14px 36px rgba(23, 21, 38, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; height: auto; }
+
+    .container { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+
+    /* Top Bar */
+    header {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(250, 248, 245, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 14px 0; gap: 16px; flex-wrap: wrap;
+    }
+    .brand { font-weight: 800; color: var(--indigo); letter-spacing: 0.3px; }
+    .nav-links { display: flex; gap: 20px; font-size: 14px; color: var(--muted); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 22px; border-radius: 999px; font-weight: 700; font-size: 14px;
+      background: linear-gradient(135deg, var(--indigo), var(--indigo-2));
+      color: #fff; border: 1px solid rgba(212, 164, 55, 0.45);
+      box-shadow: 0 8px 20px rgba(44, 22, 84, 0.22);
+      cursor: pointer; transition: transform 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-gold {
+      background: linear-gradient(135deg, #e0b345, var(--gold));
+      color: #171526; border: none;
+    }
+
+    /* Hero */
+    .hero { padding: 54px 0 36px; }
+    .hero-grid {
+      display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 36px; align-items: center;
+    }
+    .pill {
+      display: inline-block; background: var(--gold-soft); color: var(--indigo);
+      font-weight: 700; font-size: 12px; padding: 6px 14px; border-radius: 999px;
+      margin-bottom: 14px; border: 1px solid rgba(212, 164, 55, 0.45);
+    }
+    h1 { font-size: clamp(30px, 4.4vw, 48px); line-height: 1.12; color: var(--indigo); margin-bottom: 14px; }
+    .lead { font-size: 17px; color: var(--muted); margin-bottom: 22px; }
+    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 22px; }
+    .meta-strip {
+      display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; color: var(--muted);
+    }
+    .meta-strip span {
+      background: var(--surface); border: 1px solid var(--border);
+      padding: 6px 12px; border-radius: 10px;
+    }
+    .cover-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 14px; box-shadow: var(--shadow);
+    }
+    .cover-card img { border-radius: 12px; width: 100%; }
+
+    /* Process Strip */
+    .arc {
+      margin: 28px 0 56px; padding: 18px 20px; border-radius: var(--radius);
+      background: var(--indigo); color: #fff;
+      display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between;
+    }
+    .arc-label { color: var(--gold); font-weight: 700; font-size: 13px; }
+    .arc-steps { font-weight: 700; letter-spacing: 0.4px; font-size: 15px; }
+
+    /* Sections */
+    section { padding: 48px 0; }
+    .sec-head { margin-bottom: 24px; }
+    .sec-head h2 { font-size: clamp(24px, 3vw, 34px); color: var(--indigo); margin-bottom: 6px; }
+    .sec-head p { color: var(--muted); }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 22px; box-shadow: var(--shadow);
+    }
+    .card h3 { color: var(--indigo); font-size: 18px; margin-bottom: 10px; }
+    .card ul { padding-left: 18px; color: var(--muted); font-size: 14px; }
+    .card li { margin-bottom: 6px; }
+
+    /* Gallery */
+    .filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
+    .chip {
+      padding: 8px 14px; border-radius: 999px; border: 1px solid var(--border);
+      background: var(--surface); color: var(--muted); font-size: 13px; font-weight: 600;
+      cursor: pointer;
+    }
+    .chip.active { background: var(--indigo); color: #fff; border-color: var(--indigo); }
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 18px; }
+    .shot {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow);
+    }
+    .shot img { width: 100%; aspect-ratio: 4/3; object-fit: cover; }
+    .shot-body { padding: 14px; }
+    .shot-title { font-weight: 700; color: var(--indigo); font-size: 15px; }
+    .shot-cat { font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+    /* Infographic */
+    .infographic-box {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 16px; box-shadow: var(--shadow);
+    }
+    .infographic-box img { width: 100%; border-radius: 12px; }
+
+    /* FAQ & Usage */
+    details {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 16px 18px; margin-bottom: 12px;
+    }
+    summary { font-weight: 700; color: var(--indigo); cursor: pointer; }
+    details p { color: var(--muted); margin-top: 8px; font-size: 14px; }
+
+    /* Footer CTA */
+    .footer-cta {
+      background: linear-gradient(135deg, var(--indigo), var(--indigo-2));
+      color: #fff; border-radius: 24px; padding: 40px 28px; text-align: center;
+      margin: 28px 0 48px;
+    }
+    .footer-cta h2 { font-size: clamp(24px, 3.2vw, 36px); margin-bottom: 10px; }
+    .footer-cta p { color: rgba(255,255,255,0.85); max-width: 640px; margin: 0 auto 22px; }
+    .legal { font-size: 12px; color: var(--muted); text-align: center; padding-bottom: 36px; }
+
+    @media (max-width: 900px) {
+      .hero-grid, .grid-2 { grid-template-columns: 1fr; }
+      .grid-4 { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 560px) {
+      .grid-4 { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">Imagination Dreams™</div>
+      <nav class="nav-links">
+        <a href="#inside">What's Inside</a>
+        <a href="#gallery">Identity Gallery</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn btn-gold" href="https://imaginationdreams.gumroad.com/l/AIVisualIdentityPrompts" target="_blank" rel="noopener">
+        Get the PDF
+      </a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <span class="pill">First Edition, 2026 • Digital PDF • 163 Pages</span>
+          <h1>Build More Than a Logo. Create a Cohesive Visual Identity.</h1>
+          <p class="lead">
+            <strong>108 Professional AI Visual Identity Prompts</strong> turns AI exploration into a repeatable brand system—with 108 industry prompts (Beginner &amp; Advanced), a 14-prompt component toolkit, and originality audits.
+          </p>
+          <div class="cta-row">
+            <a class="btn" href="https://imaginationdreams.gumroad.com/l/AIVisualIdentityPrompts" target="_blank" rel="noopener">
+              Buy on Gumroad
+            </a>
+            <a class="btn btn-gold" href="#gallery">Explore Sample Systems</a>
+          </div>
+          <div class="meta-strip">
+            <span>9 Industries</span>
+            <span>Beginner + Advanced</span>
+            <span>Personal &amp; Client Work</span>
+            <span>English Edition</span>
+          </div>
+        </div>
+        <div class="cover-card">
+          <!-- Replace src with your uploaded cover/mockup image URL -->
+          <img src="assets/book-cover-mockup.png" alt="108 Professional AI Visual Identity Prompts book cover mockup" />
+        </div>
+      </div>
+
+      <div class="arc">
+        <div class="arc-label">CREATIVE PROCESS</div>
+        <div class="arc-steps">Explore → Develop → Refine → Build → Apply → Maintain</div>
+      </div>
+    </section>
+
+    <section id="inside">
+      <div class="sec-head">
+        <h2>What's Inside the 163-Page System</h2>
+        <p>Structured in four parts so concepts survive real touchpoints, packaging, and client handoffs.</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Part I — Start Here</h3>
+          <ul>
+            <li>Prompt customization &amp; brand exploration workflow</li>
+            <li>Visual style cheat sheet &amp; refinement techniques</li>
+            <li>Camera, lighting, format glossary &amp; AI tool guidance</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Part II — The 108-Prompt Library</h3>
+          <ul>
+            <li>9 sectors: Food &amp; Hospitality, Wellness, Education, Arts, Heritage, Tech, Nature, Lifestyle, Social Impact</li>
+            <li>Suggested palette, visual direction &amp; symbol ideas</li>
+            <li>Beginner &amp; Advanced prompt versions for every entry</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Part III — The Component Toolkit</h3>
+          <ul>
+            <li>Brand DNA Card &amp; 12-step development workflow</li>
+            <li>14 component prompts + logo/small-size variations</li>
+            <li>Color/typography, patterns, packaging, web, social &amp; checklist</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Part IV — Originality &amp; Consistency Guide</h3>
+          <ul>
+            <li>Similarity audits &amp; avoiding generic industry symbols</li>
+            <li>Controlled prompt variables &amp; bilingual considerations</li>
+            <li>Design tokens, governance &amp; version control</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head">
+        <h2>Why a System Beats a Single Mark</h2>
+        <p>Logo, color palette, typography, graphics, and real-world applications working together.</p>
+      </div>
+      <div class="infographic-box">
+        <!-- Replace src with your uploaded "A Brand Is More Than a Logo" infographic URL -->
+        <img src="assets/brand-is-more-than-logo.png" alt="A Brand Is More Than a Logo infographic" />
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="sec-head">
+        <h2>Sample Visual Identity Systems</h2>
+        <p>Examples of cohesive boards and touchpoints generated from structured AI identity workflows.</p>
+      </div>
+
+      <div class="filters">
+        <button class="chip active" data-filter="all">All (8)</button>
+        <button class="chip" data-filter="editorial">Editorial &amp; Courses</button>
+        <button class="chip" data-filter="food">Food &amp; Hospitality</button>
+        <button class="chip" data-filter="gear">Gear &amp; Retail</button>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <article class="shot" data-cat="gear">
+          <img src="assets/loopa.webp" alt="LOOPA visual identity system" />
+          <div class="shot-body">
+            <div class="shot-title">LOOPA</div>
+            <div class="shot-cat">Modular Packaging &amp; Retail System</div>
+          </div>
+        </article>
+        <article class="shot" data-cat="gear">
+          <img src="assets/summit-rescue.webp" alt="SUMMIT RESCUE identity board" />
+          <div class="shot-body">
+            <div class="shot-title">SUMMIT RESCUE</div>
+            <div class="shot-cat">Field Gear, Apparel &amp; Access Pass</div>
+          </div>
+        </article>
+        <article class="shot" data-cat="editorial">
+          <img src="assets/botaniart.png" alt="BotaniArt visual identity" />
+          <div class="shot-body">
+            <div class="shot-title">BotaniArt</div>
+            <div class="shot-cat">Botanical Course, Web &amp; Pattern</div>
+          </div>
+        </article>
+        <article class="shot" data-cat="food">
+          <img src="assets/lantern-lane.webp" alt="LANTERN LANE NIGHT MARKET identity" />
+          <div class="shot-body">
+            <div class="shot-title">LANTERN LANE NIGHT MARKET</div>
+            <div class="shot-cat">Packaging, Avatar &amp; Signage</div>
+          </div>
+        </article>
+        <article class="shot" data-cat="editorial">
+          <img src="assets/botanical-art-studio.png" alt="Botanical Art Studio identity" />
+          <div class="shot-body">
+            <div class="shot-title">Botanical Art Studio</div>
+            <div class="shot-cat">Identity Sheet &amp; Notebook Mockup</div>
+          </div>
+        </article>
+        <article class="shot" data-cat="food">
+          <img src="assets/gather-and-grain.webp" alt="GATHER & GRAIN COFFEE identity" />
+          <div class="shot-body">
+            <div class="shot-title">GATHER &amp; GRAIN COFFEE</div>
+            <div class="shot-cat">Emblem, Sleeves, Loyalty Card &amp; Menu</div>
+          </div>
+        </article>
+        <article class="shot" data-cat="editorial">
+          <img src="assets/leaf-and-loom.webp" alt="LEAF & LOOM ATELIER identity" />
+          <div class="shot-body">
+            <div class="shot-title">LEAF &amp; LOOM ATELIER</div>
+            <div class="shot-cat">Editorial Crest &amp; Storefront</div>
+          </div>
+        </article>
+        <article class="shot" data-cat="editorial">
+          <img src="assets/botaniart-alt.png" alt="BotaniArt alternate system" />
+          <div class="shot-body">
+            <div class="shot-title">BotaniArt — Edition Sheet</div>
+            <div class="shot-cat">Typography, Swatches &amp; Tote</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="sec-head">
+        <h2>FAQ &amp; Usage Notes</h2>
+      </div>
+      <details>
+        <summary>Can I use these prompts for client projects?</summary>
+        <p>Yes. You may use the prompts for your own projects and client work. Redistribution, resale, or sharing of the book or its contents is not permitted without written permission.</p>
+      </details>
+      <details>
+        <summary>Do AI outputs need manual refinement?</summary>
+        <p>Yes. AI-generated concepts require human review and refinement. Final logos, typography, trademarks, and production files should be checked and finalized independently.</p>
+      </details>
+    </section>
+
+    <div class="footer-cta">
+      <h2>Ready to Build Cohesive Brand Systems?</h2>
+      <p>Get the 163-page English PDF edition from Imagination Dreams™ and start moving from single marks to complete visual systems.</p>
+      <a class="btn btn-gold" href="https://imaginationdreams.gumroad.com/l/AIVisualIdentityPrompts" target="_blank" rel="noopener">
+        Download on Gumroad
+      </a>
+    </div>
+
+    <p class="legal">
+      Imagination Dreams™ • First Edition, 2026 • Results vary depending on the AI tool used.
+    </p>
+  </main>
+
+  <script>
+    const chips = document.querySelectorAll('.chip');
+    const shots = document.querySelectorAll('.shot');
+    chips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        chips.forEach((c) => c.classList.remove('active'));
+        chip.classList.add('active');
+        const filter = chip.dataset.filter;
+        shots.forEach((shot) => {
+          shot.style.display = (filter === 'all' || shot.dataset.cat === filter) ? '' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>
